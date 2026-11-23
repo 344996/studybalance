@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#F5F3FF" />
+    <meta name="description" content="StudyBalance — Study smarter. Live better." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="StudyBalance" />
+    <link rel="icon" type="image/svg+xml" href="/studybalance/favicon.svg" />
+    <link rel="apple-touch-icon" href="/studybalance/apple-touch-icon.png" />
+    <title>StudyBalance</title>
+    <script>
+      // Apply the saved theme before first paint so dark mode never flashes white.
+      try {
+        var t = localStorage.getItem('sb-theme') || 'light'
+        var dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)
+        if (dark) document.documentElement.classList.add('dark')
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/studybalance/assets/index-D3PQSuks.js"></script>
+    <link rel="modulepreload" crossorigin href="/studybalance/assets/react-CDP4BiGb.js">
+    <link rel="modulepreload" crossorigin href="/studybalance/assets/motion-Cqs1lo9J.js">
+    <link rel="modulepreload" crossorigin href="/studybalance/assets/ai-BAmWVdLL.js">
+    <link rel="modulepreload" crossorigin href="/studybalance/assets/data-COpUp2B3.js">
+    <link rel="modulepreload" crossorigin href="/studybalance/assets/charts-DnMBMyjq.js">
+    <link rel="stylesheet" crossorigin href="/studybalance/assets/index-COIwpO4U.css">
+  <link rel="manifest" href="/studybalance/manifest.webmanifest"></head>
+  <body>
+    <div id="root">
+      <div id="splash" style="position:fixed;inset:0;display:grid;place-items:center;background:linear-gradient(160deg,#F5F3FF,#EDE9FF 60%,#FCE7F3)">
+        <div style="text-align:center;font-family:system-ui,sans-serif">
+          <img src="/studybalance/favicon.svg" width="88" height="88" alt="" style="border-radius:22px;box-shadow:0 12px 32px rgba(109,90,230,.35)" />
+          <div style="margin-top:16px;font-weight:700;font-size:22px;color:#1E1B4B">StudyBalance</div>
+          <div style="margin-top:4px;font-size:13px;color:#6B6894">Study smarter. Live better.</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
